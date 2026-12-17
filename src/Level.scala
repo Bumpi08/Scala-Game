@@ -8,6 +8,10 @@ class Level (t:Int){
     }
 
   }
+  def ajoutrocher(n:Int,m:Int): Array[Array[Int]] = {
+    table(n)(m) = 1
+    return table
+  }
 
 
 }
