@@ -1,3 +1,3 @@
-object main {
-
+object main extends App{
+  println("le debut")
 }
