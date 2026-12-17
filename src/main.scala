@@ -6,14 +6,15 @@ object main extends App{
     var table: Array[Array[Int]] = Array.ofDim(t, t)
     for (i <- table.indices){
       for (j <- table(i).indices){
-        if (i == 0 || j== 0){
+        if (i == 0 || j== 0 || i == t || j == t){
           table(i)(j) = 1
         }
       }
-      println(table.map(_.mkString(" ")).mkString("\n"))
-    }
-  }
 
-  var i = new FunGraphics(500, 500)
+    }
+     println(table.map(_.mkString(" ")).mkString("\n"))
+  }
+  affichetableau(10)
+
 
 }
