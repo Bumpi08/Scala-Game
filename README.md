@@ -1,1 +1,1 @@
-Ce projet est vide (pour l'instant)
+Ce jeu s'appelant Ice Puzzle, est un jeu inspiré de certaines énigmes de Pokemon. Le but est simple, arriver d'un point A à un point B. Pour cela, le personnage choisi une direction et avance obligatoirement jusqu'au prochain obstacle. Il faut alors réfléchir à un passage permettant d'arrivé sur la case de sortie en prenant compte des obstacles.
