@@ -1,5 +1,7 @@
+import hevs.graphics.FunGraphics
+
 object main extends App{
-  println("le debut")
-  println("YOOOOO")
-  var a = 0
+
+  var i = new FunGraphics(500, 500)
+
 }
