@@ -12,6 +12,10 @@ class Level (t:Int){
     table(n)(m) = 1
     return table
   }
+  def afficher() : String ={
+    println(table.map(_.mkString(" ")).mkString("\n"))
+    return table.map(_.mkString(" ")).mkString("\n")
+  }
 
 
 }
