@@ -6,26 +6,23 @@ object main extends App{
   def drawLevel(fg : FunGraphics, lvl : Level): Unit = {
     for(i <- lvl.grille.indices){
       for (j <- lvl.grille(0).indices){
-        if(lvl.grille(i)(j) == 1) {
-          fg.drawFillRect(20*i, 20*j, 20, 20)
+        lvl.grille(i)(j) match {
+          case 1 => fg.setColor(Color.black)
+          case 2 => fg.setColor(Color.red)
+          case _ => fg.setColor(Color.white)
         }
+        fg.drawFillRect(50*i, 50*j, 50, 50)
       }
     }
   }
 
-  var level1 : Level = new Level(8)
-  level1.ajoutrocher(5,5)
-  level1.ajoutrocher(6,6)
-  level1.afficher()
-
-  var player : Array[Int] = new Array(2)
+  var level1 : Level = Levels.level1
+  var player : (Int,Int) = level1.startPos
 
 
   var fg = new FunGraphics(500,500)
   fg.setColor(Color.black)
   drawLevel(fg, level1)
-
-
 
 
 
